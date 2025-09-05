@@ -9,8 +9,6 @@ I'm an engineer with a Master's degree in Embedded Systems Electronics from the 
 
 > **Fun fact:** I once presented my projects to the President of Mozambique—talk about a global stage!
 
-Currently seeking a challenging position or a doctoral research opportunity to push the boundaries of innovation.
-
 ---
 
 ## 🛠️ Top Skills
